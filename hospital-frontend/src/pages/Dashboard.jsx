@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 
-`[https://careplus-hospital-management-production.up.railway.app](https://careplus-hospital-management-production.up.railway.app)`
+const API = `${import.meta.env.VITE_API_URL}/api`;
 
 const toKey = (date) => date.toLocaleDateString('en-CA');
 
