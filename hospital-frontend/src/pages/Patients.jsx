@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react';
 
-const API = `${import.meta.env.VITE_API_URL}/api/patients`;
+`[https://careplus-hospital-management-production.up.railway.app](https://careplus-hospital-management-production.up.railway.app)`
 
 function Patients() {
   const [patients, setPatients] = useState([]);
