@@ -1,7 +1,7 @@
 
 import { useEffect, useState } from 'react';
 
-const API = 'http://localhost:8080/api/patients';
+const API = `${import.meta.env.VITE_API_URL}/api/patients`;
 
 function Patients() {
   const [patients, setPatients] = useState([]);
