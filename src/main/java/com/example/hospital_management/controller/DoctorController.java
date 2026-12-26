@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 
 import com.example.hospital_management.entity.Doctor;
 import com.example.hospital_management.service.DoctorService;
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = "*")
 @RestController
 @RequestMapping("/api/doctors")
 public class DoctorController {
